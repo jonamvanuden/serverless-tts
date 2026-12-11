@@ -1,0 +1,9 @@
+{
+  "input": {
+    "text": "Fire don't hire. Today we talk about why your next employee might be an AI agent.",
+    "language": "English",
+    "voice": "default",
+    "pad_start_ms": 500,
+    "pad_end_ms": 1000
+  }
+}
