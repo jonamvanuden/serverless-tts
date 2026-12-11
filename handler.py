@@ -23,6 +23,7 @@ import time
 import urllib.request
 
 import numpy as np
+import runpod
 import soundfile as sf
 
 MODEL_ID = os.getenv("TTS_MODEL", "Qwen/Qwen3-TTS-12Hz-1.7B-Base")
@@ -154,7 +155,5 @@ def handler(job):
 
 
 if __name__ == "__main__":
-    import runpod
-
     get_model()  # load during cold start, before the first job
     runpod.serverless.start({"handler": handler})
