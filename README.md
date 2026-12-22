@@ -4,6 +4,14 @@ RunPod serverless worker: **text in → WAV in a cloned voice out** (Qwen3-TTS 1
 
 Works exactly like the voice-clone tab of the official Qwen3-TTS Gradio demo: one call with the whole text, reference audio + reference text, `x_vector_only_mode=False`, `max_new_tokens=2048`, bf16, sdpa. **No chunking.**
 
+## Project status
+
+This project was developed to evaluate cost-efficient, on-demand GPU inference using RunPod Serverless, avoiding the expense of continuously running dedicated GPU instances.
+
+Testing revealed that GPU availability could be unpredictable, occasionally resulting in extended provisioning delays. Consequently, dedicated GPU instances are currently preferred for production workloads that require predictable availability and throughput.
+
+This repository remains available as a reference implementation.
+
 ## Voice
 
 Put your reference voice in `voices/`:
